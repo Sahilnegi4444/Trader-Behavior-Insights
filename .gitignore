@@ -1,4 +1,5 @@
-.venv/
-venv/
-.csv/
-/.csv
+.env
+.venv
+venv
+.ipynb_checkpoints/
+__pycache__/
